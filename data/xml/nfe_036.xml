@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35260977888999000181550010000010361700010361" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1036</nNF>
+        <dhEmi>2026-09-25T16:05:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>77888999000181</CNPJ>
+        <xNome>TermoRefratários SP Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-040</cProd>
+          <xProd>Papel kraft forro de pallet (kg)</xProd>
+          <NCM>48041100</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>660.00</qCom>
+          <vUnCom>6.20</vUnCom>
+          <vProd>4092.00</vProd>
+          <xPed>PC-2026-036</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4092.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>491.04</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4092.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>LG-004</cProd>
+          <xProd>Paletizacao e shrink mecanizado</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1353</CFOP>
+          <qCom>132.00</qCom>
+          <vUnCom>18.50</vUnCom>
+          <vProd>2442.00</vProd>
+          <xPed>PC-2026-036</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2442.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>293.04</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>2442.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>LG-001</cProd>
+          <xProd>Frete dedicado carga fechada SP</xProd>
+          <NCM>49019900</NCM>
+          <CFOP>1353</CFOP>
+          <qCom>7.00</qCom>
+          <vUnCom>1450.00</vUnCom>
+          <vProd>10150.00</vProd>
+          <xPed>PC-2026-036</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>10150.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>1218.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>10150.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>16684.00</vBC>
+          <vICMS>2002.08</vICMS>
+          <vProd>16684.00</vProd>
+          <vIPI>0.00</vIPI>
+          <vFrete>0.00</vFrete>
+          <vDesc>275.00</vDesc>
+          <vNF>16409.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35260977888999000181550010000010361700010361</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

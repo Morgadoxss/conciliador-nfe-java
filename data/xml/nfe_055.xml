@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261144555666000181550010000010551700010557" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1055</nNF>
+        <dhEmi>2026-11-14T08:18:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>44555666000181</CNPJ>
+        <xNome>Vetor Transportes e Logística</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>LG-004</cProd>
+          <xProd>Paletizacao e shrink mecanizado</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1353</CFOP>
+          <qCom>144.00</qCom>
+          <vUnCom>18.50</vUnCom>
+          <vProd>2664.00</vProd>
+          <xPed>PC-2026-055</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2664.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>319.68</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>2664.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>LG-001</cProd>
+          <xProd>Frete dedicado carga fechada SP</xProd>
+          <NCM>49019900</NCM>
+          <CFOP>1353</CFOP>
+          <qCom>7.00</qCom>
+          <vUnCom>1450.00</vUnCom>
+          <vProd>10150.00</vProd>
+          <xPed>PC-2026-055</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>10150.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>1218.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>10150.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>12814.00</vBC>
+          <vICMS>1537.68</vICMS>
+          <vProd>12814.00</vProd>
+          <vIPI>0.00</vIPI>
+          <vFrete>0.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>12814.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261144555666000181550010000010551700010557</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe33260927364519000105550010000010251700010259" versao="4.00">
+      <ide>
+        <cUF>33</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1025</nNF>
+        <dhEmi>2026-09-02T14:48:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>27364519000105</CNPJ>
+        <xNome>Energia &amp; Utilidades Sudeste</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MN-020</cProd>
+          <xProd>Oleo lubrificante sintetico ISO 220</xProd>
+          <NCM>27101932</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>250.00</qCom>
+          <vUnCom>34.50</vUnCom>
+          <vProd>8625.00</vProd>
+          <xPed>PC-2026-025</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>8625.00</vBC>
+              <pICMS>7.00</pICMS>
+              <vICMS>603.75</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>8625.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>MN-024</cProd>
+          <xProd>Filtro coalescente linha ar comp.</xProd>
+          <NCM>84213990</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>23.00</qCom>
+          <vUnCom>178.00</vUnCom>
+          <vProd>4094.00</vProd>
+          <xPed>PC-2026-025</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4094.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>491.28</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4094.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>204.70</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>12719.00</vBC>
+          <vICMS>1095.03</vICMS>
+          <vProd>12719.00</vProd>
+          <vIPI>204.70</vIPI>
+          <vFrete>340.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>13263.70</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>33260927364519000105550010000010251700010259</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

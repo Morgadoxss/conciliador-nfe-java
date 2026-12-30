@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261233444555000181550010000010701700010700" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1070</nNF>
+        <dhEmi>2026-12-21T14:03:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>33444555000181</CNPJ>
+        <xNome>Química Bandeirantes Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-009</cProd>
+          <xProd>Sulfato de sodio anidro (kg)</xProd>
+          <NCM>28331110</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>1500.00</qCom>
+          <vUnCom>4.85</vUnCom>
+          <vProd>7275.00</vProd>
+          <xPed>PC-2026-070</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7275.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>873.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7275.00</vBC>
+              <pIPI>3.25</pIPI>
+              <vIPI>236.44</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>MP-014</cProd>
+          <xProd>Oxido de alumina tecnico (kg)</xProd>
+          <NCM>28182090</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>563.00</qCom>
+          <vUnCom>11.40</vUnCom>
+          <vProd>6418.20</vProd>
+          <xPed>PC-2026-070</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>6418.20</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1155.28</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6418.20</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>320.91</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>13693.20</vBC>
+          <vICMS>2028.28</vICMS>
+          <vProd>13693.20</vProd>
+          <vIPI>557.35</vIPI>
+          <vFrete>295.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>14545.55</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261233444555000181550010000010701700010700</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

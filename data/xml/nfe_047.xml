@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261066777888000181550010000010471700010470" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1047</nNF>
+        <dhEmi>2026-10-23T09:22:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>66777888000181</CNPJ>
+        <xNome>Madeireira Alto Tietê Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-031</cProd>
+          <xProd>Filme stretch 500mm 25 micras</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>99.00</qCom>
+          <vUnCom>54.00</vUnCom>
+          <vProd>5346.00</vProd>
+          <xPed>PC-2026-047</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>5346.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>641.52</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>5346.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>267.30</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-033</cProd>
+          <xProd>Cantoneira papelao prensado 2m</xProd>
+          <NCM>48239099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>660.00</qCom>
+          <vUnCom>6.40</vUnCom>
+          <vProd>4224.00</vProd>
+          <xPed>PC-2026-047</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4224.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>506.88</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4224.00</vBC>
+              <pIPI>3.25</pIPI>
+              <vIPI>137.28</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EM-022</cProd>
+          <xProd>Pallet PBR madeira tratada</xProd>
+          <NCM>44152000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>132.00</qCom>
+          <vUnCom>68.00</vUnCom>
+          <vProd>8976.00</vProd>
+          <xPed>PC-2026-047</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>8976.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>1077.12</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>8976.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>18546.00</vBC>
+          <vICMS>2225.52</vICMS>
+          <vProd>18546.00</vProd>
+          <vIPI>404.58</vIPI>
+          <vFrete>290.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>19240.58</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261066777888000181550010000010471700010470</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

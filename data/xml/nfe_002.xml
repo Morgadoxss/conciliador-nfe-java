@@ -1,54 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261133444555000181550010000010021700010022" versao="4.00">
+    <infNFe Id="NFe35260722333444000181550010000010021700010021" versao="4.00">
       <ide>
         <cUF>35</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1002</nNF>
-        <dhEmi>2026-11-05T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-04T09:07:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>33444555000181</CNPJ>
-        <xNome>Química Bandeirantes Ltda</xNome>
+        <CNPJ>22333444000181</CNPJ>
+        <xNome>Mineração Paulista S.A.</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>MP-002</cProd>
-          <xProd>Barrilha densa soda calcinada (t)</xProd>
-          <NCM>28362010</NCM>
+          <cProd>MP-003</cProd>
+          <xProd>Calcario calcitico moido (t)</xProd>
+          <NCM>25210000</NCM>
           <CFOP>1101</CFOP>
-          <qCom>25.00</qCom>
-          <vUnCom>2150.00</vUnCom>
-          <vProd>53750.00</vProd>
+          <qCom>44.00</qCom>
+          <vUnCom>142.00</vUnCom>
+          <vProd>6248.00</vProd>
           <xPed>PC-2026-002</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>53750.00</vBC>
+              <vBC>6248.00</vBC>
               <pICMS>12.00</pICMS>
-              <vICMS>6450.00</vICMS>
+              <vICMS>749.76</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6248.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>MP-008</cProd>
+          <xProd>Dolomita calcinada industrial (t)</xProd>
+          <NCM>25181000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>33.00</qCom>
+          <vUnCom>198.50</vUnCom>
+          <vProd>6550.50</vProd>
+          <xPed>PC-2026-002</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>6550.50</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>786.06</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6550.50</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>MP-012</cProd>
+          <xProd>Quartzo granulado malha 40 (t)</xProd>
+          <NCM>25061000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>24.00</qCom>
+          <vUnCom>275.00</vUnCom>
+          <vProd>6600.00</vProd>
+          <xPed>PC-2026-002</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>6600.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>792.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6600.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>53750.00</vBC>
-          <vICMS>6450.00</vICMS>
-          <vProd>53750.00</vProd>
-          <vFrete>620.00</vFrete>
+          <vBC>19398.50</vBC>
+          <vICMS>2327.82</vICMS>
+          <vProd>19398.50</vProd>
+          <vIPI>0.00</vIPI>
+          <vFrete>335.00</vFrete>
           <vDesc>0.00</vDesc>
-          <vNF>54370.00</vNF>
+          <vNF>19733.50</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261133444555000181550010000010021700010022</chNFe>
+      <chNFe>35260722333444000181550010000010021700010021</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

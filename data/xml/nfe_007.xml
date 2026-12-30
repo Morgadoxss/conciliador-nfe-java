@@ -1,54 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261111222333000181550010000010071700010070" versao="4.00">
+    <infNFe Id="NFe35260733444555000181550010000010071700010079" versao="4.00">
       <ide>
         <cUF>35</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1007</nNF>
-        <dhEmi>2026-11-19T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-14T14:42:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>11222333000181</CNPJ>
-        <xNome>Alfa Embalagens Ltda</xNome>
+        <CNPJ>33444555000181</CNPJ>
+        <xNome>Química Bandeirantes Ltda</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>EM-015</cProd>
-          <xProd>Caixa papelao ondulado 12 tacas</xProd>
-          <NCM>48191000</NCM>
+          <cProd>MP-014</cProd>
+          <xProd>Oxido de alumina tecnico (kg)</xProd>
+          <NCM>28182090</NCM>
           <CFOP>1101</CFOP>
-          <qCom>2500.00</qCom>
-          <vUnCom>3.85</vUnCom>
-          <vProd>9625.00</vProd>
+          <qCom>450.00</qCom>
+          <vUnCom>11.40</vUnCom>
+          <vProd>5130.00</vProd>
           <xPed>PC-2026-007</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>9625.00</vBC>
-              <pICMS>18.00</pICMS>
-              <vICMS>2213.75</vICMS>
+              <vBC>5130.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>615.60</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>5130.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>256.50</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>MP-002</cProd>
+          <xProd>Barrilha densa soda calcinada (t)</xProd>
+          <NCM>28362010</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>20.00</qCom>
+          <vUnCom>2150.00</vUnCom>
+          <vProd>43000.00</vProd>
+          <xPed>PC-2026-007</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>43000.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>5160.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>43000.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>2150.00</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>9625.00</vBC>
-          <vICMS>2213.75</vICMS>
-          <vProd>9625.00</vProd>
-          <vFrete>190.00</vFrete>
+          <vBC>48130.00</vBC>
+          <vICMS>5775.60</vICMS>
+          <vProd>48130.00</vProd>
+          <vIPI>2406.50</vIPI>
+          <vFrete>610.00</vFrete>
           <vDesc>0.00</vDesc>
-          <vNF>9815.00</vNF>
+          <vNF>51146.50</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261111222333000181550010000010071700010070</chNFe>
+      <chNFe>35260733444555000181550010000010071700010079</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

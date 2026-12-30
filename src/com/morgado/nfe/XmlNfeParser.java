@@ -52,6 +52,7 @@ public final class XmlNfeParser {
             Element det = (Element) detNodes.item(i);
             Element prod = first(det, "prod");
             Element icms = first(det, "ICMS");
+            Element ipi = first(det, "IPI");
             itens.add(new ItemNfe(
                     text(prod, "cProd"),
                     text(prod, "xProd"),
@@ -62,6 +63,8 @@ public final class XmlNfeParser {
                     decimal(prod, "vProd"),
                     decimal(icms, "pICMS"),
                     decimal(icms, "vICMS"),
+                    decimal(ipi, "pIPI"),
+                    decimal(ipi, "vIPI"),
                     text(prod, "xPed")
             ));
         }
@@ -78,6 +81,7 @@ public final class XmlNfeParser {
                 text(emit, "CNPJ"),
                 text(emit, "xNome"),
                 decimal(icmsTot, "vProd"),
+                decimal(icmsTot, "vIPI"),
                 decimal(icmsTot, "vFrete"),
                 decimal(icmsTot, "vDesc"),
                 decimal(icmsTot, "vICMS"),

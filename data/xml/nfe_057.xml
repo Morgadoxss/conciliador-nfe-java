@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261177888999000181550010000010571700010578" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1057</nNF>
+        <dhEmi>2026-11-18T10:32:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>77888999000181</CNPJ>
+        <xNome>TermoRefratários SP Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>RF-009</cProd>
+          <xProd>Manta fibra ceramica 25mm (rl)</xProd>
+          <NCM>68061000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>16.00</qCom>
+          <vUnCom>457.80</vUnCom>
+          <vProd>7324.80</vProd>
+          <xPed>PC-2026-057</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7324.80</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1318.46</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7324.80</vBC>
+              <pIPI>9.75</pIPI>
+              <vIPI>714.17</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>RF-001</cProd>
+          <xProd>Tijolo magnesiano forno tanque</xProd>
+          <NCM>69021019</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>80.00</qCom>
+          <vUnCom>148.00</vUnCom>
+          <vProd>11840.00</vProd>
+          <xPed>PC-2026-057</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>11840.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>2131.20</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>11840.00</vBC>
+              <pIPI>6.50</pIPI>
+              <vIPI>769.60</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>RF-005</cProd>
+          <xProd>Massa refrataria aluminosa (kg)</xProd>
+          <NCM>38160012</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>500.00</qCom>
+          <vUnCom>12.80</vUnCom>
+          <vProd>6400.00</vProd>
+          <xPed>PC-2026-057</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>6400.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1152.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6400.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>320.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>25564.80</vBC>
+          <vICMS>4601.66</vICMS>
+          <vProd>25564.80</vProd>
+          <vIPI>1803.77</vIPI>
+          <vFrete>420.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>27788.57</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261177888999000181550010000010571700010578</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

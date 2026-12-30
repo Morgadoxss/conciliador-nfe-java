@@ -1,54 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261166777888000181550010000010051700010059" versao="4.00">
+    <infNFe Id="NFe35260777888999000181550010000010051700010058" versao="4.00">
       <ide>
         <cUF>35</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1005</nNF>
-        <dhEmi>2026-11-14T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-10T12:28:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>66777888000181</CNPJ>
-        <xNome>Madeireira Alto Tietê Ltda</xNome>
+        <CNPJ>77888999000181</CNPJ>
+        <xNome>TermoRefratários SP Ltda</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>EM-022</cProd>
-          <xProd>Pallet PBR madeira tratada</xProd>
-          <NCM>44152000</NCM>
+          <cProd>RF-005</cProd>
+          <xProd>Massa refrataria aluminosa (kg)</xProd>
+          <NCM>38160012</NCM>
           <CFOP>1101</CFOP>
-          <qCom>108.00</qCom>
-          <vUnCom>68.00</vUnCom>
-          <vProd>7344.00</vProd>
+          <qCom>605.00</qCom>
+          <vUnCom>12.80</vUnCom>
+          <vProd>7744.00</vProd>
           <xPed>PC-2026-005</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>7344.00</vBC>
-              <pICMS>12.00</pICMS>
-              <vICMS>881.28</vICMS>
+              <vBC>7744.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1393.92</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7744.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>387.20</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>RF-009</cProd>
+          <xProd>Manta fibra ceramica 25mm (rl)</xProd>
+          <NCM>68061000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>19.00</qCom>
+          <vUnCom>420.00</vUnCom>
+          <vProd>7980.00</vProd>
+          <xPed>PC-2026-005</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7980.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1436.40</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7980.00</vBC>
+              <pIPI>9.75</pIPI>
+              <vIPI>778.05</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>RF-001</cProd>
+          <xProd>Tijolo magnesiano forno tanque</xProd>
+          <NCM>69021019</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>96.00</qCom>
+          <vUnCom>148.00</vUnCom>
+          <vProd>14208.00</vProd>
+          <xPed>PC-2026-005</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>14208.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>2557.44</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>14208.00</vBC>
+              <pIPI>6.50</pIPI>
+              <vIPI>923.52</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>7344.00</vBC>
-          <vICMS>881.28</vICMS>
-          <vProd>7344.00</vProd>
-          <vFrete>240.00</vFrete>
+          <vBC>29932.00</vBC>
+          <vICMS>5387.76</vICMS>
+          <vProd>29932.00</vProd>
+          <vIPI>2088.77</vIPI>
+          <vFrete>500.00</vFrete>
           <vDesc>0.00</vDesc>
-          <vNF>7584.00</vNF>
+          <vNF>32520.77</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261166777888000181550010000010051700010059</chNFe>
+      <chNFe>35260777888999000181550010000010051700010058</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

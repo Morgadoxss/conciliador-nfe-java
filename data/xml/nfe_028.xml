@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe31260988999111000102550010000010281700010282" versao="4.00">
+      <ide>
+        <cUF>31</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1028</nNF>
+        <dhEmi>2026-09-08T08:09:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>88999111000102</CNPJ>
+        <xNome>PackFlex Polímeros S.A.</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-054</cProd>
+          <xProd>Cinta arqueacao PET 16mm (rl)</xProd>
+          <NCM>39206299</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>26.00</qCom>
+          <vUnCom>185.00</vUnCom>
+          <vProd>4810.00</vProd>
+          <xPed>PC-2026-028</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4810.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>577.20</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4810.00</vBC>
+              <pIPI>6.50</pIPI>
+              <vIPI>312.65</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-058</cProd>
+          <xProd>Selo metalico arqueacao 16mm (cx)</xProd>
+          <NCM>83099000</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>20.00</qCom>
+          <vUnCom>64.00</vUnCom>
+          <vProd>1280.00</vProd>
+          <xPed>PC-2026-028</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>1280.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>153.60</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>1280.00</vBC>
+              <pIPI>9.75</pIPI>
+              <vIPI>124.80</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>6090.00</vBC>
+          <vICMS>730.80</vICMS>
+          <vProd>6090.00</vProd>
+          <vIPI>437.45</vIPI>
+          <vFrete>505.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>7032.45</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>31260988999111000102550010000010281700010282</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

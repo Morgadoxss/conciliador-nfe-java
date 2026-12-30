@@ -1,12 +1,177 @@
 pedido;cnpj_fornecedor;fornecedor;codigo_item;descricao;quantidade;valor_unitario;aliquota_icms
 PC-2026-001;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);80.00;185.00;0.12
-PC-2026-002;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);25.00;2150.00;0.12
-PC-2026-003;11222333000181;Alfa Embalagens Ltda;EM-010;Colmeia divisora papelao p/ 24 copos;4000.00;2.40;0.12
-PC-2026-004;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);40.00;142.00;0.12
-PC-2026-005;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;120.00;68.00;0.12
-PC-2026-006;55666777000181;Delta EPI e Segurança Ltda;EP-004;Oculos de protecao incolor CA 11268;150.00;14.50;0.18
-PC-2026-007;11222333000181;Alfa Embalagens Ltda;EM-015;Caixa papelao ondulado 12 tacas;2500.00;3.85;0.18
-PC-2026-009;33444555000181;Química Bandeirantes Ltda;MP-005;Feldspato potassico (t);18.00;510.00;0.12
-PC-2026-010;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;80.00;29.90;0.18
-PC-2026-011;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;90.00;54.00;0.12
-PC-2026-012;44555666000181;Vetor Transportes e Logística;EM-040;Papel kraft forro de pallet (kg);600.00;6.20;0.12
+PC-2026-001;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);40.00;142.00;0.12
+PC-2026-002;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);44.00;142.00;0.12
+PC-2026-002;22333444000181;Mineração Paulista S.A.;MP-008;Dolomita calcinada industrial (t);33.00;198.50;0.12
+PC-2026-002;22333444000181;Mineração Paulista S.A.;MP-012;Quartzo granulado malha 40 (t);24.00;275.00;0.12
+PC-2026-003;88999111000102;PackFlex Polímeros S.A.;EM-051;Saco termocontratil PEBD (kg);563.00;16.40;0.12
+PC-2026-003;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);40.00;185.00;0.12
+PC-2026-003;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);31.00;64.00;0.12
+PC-2026-004;11222333000181;Alfa Embalagens Ltda;EM-015;Caixa papelao ondulado 12 tacas;2250.00;3.85;0.18
+PC-2026-004;11222333000181;Alfa Embalagens Ltda;EM-018;Separador micro-ondulado 40x60;2880.00;1.65;0.12
+PC-2026-005;77888999000181;TermoRefratários SP Ltda;RF-005;Massa refrataria aluminosa (kg);600.00;12.80;0.18
+PC-2026-005;77888999000181;TermoRefratários SP Ltda;RF-009;Manta fibra ceramica 25mm (rl);19.00;420.00;0.18
+PC-2026-005;77888999000181;TermoRefratários SP Ltda;RF-001;Tijolo magnesiano forno tanque;96.00;148.00;0.18
+PC-2026-006;66777888000181;Madeireira Alto Tietê Ltda;EM-033;Cantoneira papelao prensado 2m;480.00;6.40;0.12
+PC-2026-006;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;96.00;68.00;0.12
+PC-2026-006;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;72.00;54.00;0.12
+PC-2026-007;33444555000181;Química Bandeirantes Ltda;MP-014;Oxido de alumina tecnico (kg);450.00;11.40;0.18
+PC-2026-007;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);20.00;2150.00;0.12
+PC-2026-009;44555666000181;Vetor Transportes e Logística;EM-040;Papel kraft forro de pallet (kg);750.00;6.20;0.12
+PC-2026-009;44555666000181;Vetor Transportes e Logística;LG-004;Paletizacao e shrink mecanizado;150.00;18.50;0.12
+PC-2026-009;44555666000181;Vetor Transportes e Logística;LG-001;Frete dedicado carga fechada SP;8.00;1450.00;0.12
+PC-2026-010;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;11.00;215.00;0.12
+PC-2026-010;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;13.00;340.00;0.12
+PC-2026-011;11222333000181;Alfa Embalagens Ltda;EM-010;Colmeia divisora papelao 24 copos;4800.00;2.40;0.12
+PC-2026-011;11222333000181;Alfa Embalagens Ltda;EM-015;Caixa papelao ondulado 12 tacas;3000.00;3.85;0.18
+PC-2026-011;11222333000181;Alfa Embalagens Ltda;EM-018;Separador micro-ondulado 40x60;3840.00;1.65;0.12
+PC-2026-012;66777888000181;Madeireira Alto Tietê Ltda;EM-033;Cantoneira papelao prensado 2m;480.00;6.40;0.12
+PC-2026-012;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;96.00;68.00;0.12
+PC-2026-012;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;72.00;54.00;0.12
+PC-2026-013;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;220.00;34.50;0.07
+PC-2026-013;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;20.00;178.00;0.12
+PC-2026-014;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);50.00;142.00;0.12
+PC-2026-014;22333444000181;Mineração Paulista S.A.;MP-008;Dolomita calcinada industrial (t);38.00;198.50;0.12
+PC-2026-014;22333444000181;Mineração Paulista S.A.;MP-012;Quartzo granulado malha 40 (t);28.00;275.00;0.12
+PC-2026-015;88999111000102;PackFlex Polímeros S.A.;EM-051;Saco termocontratil PEBD (kg);405.00;16.40;0.12
+PC-2026-015;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);29.00;185.00;0.12
+PC-2026-015;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);23.00;64.00;0.12
+PC-2026-016;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);24.00;2150.00;0.12
+PC-2026-016;33444555000181;Química Bandeirantes Ltda;MP-005;Feldspato potassico (t);22.00;510.00;0.12
+PC-2026-017;11222333000181;Alfa Embalagens Ltda;EM-018;Separador micro-ondulado 40x60;2560.00;1.65;0.12
+PC-2026-017;11222333000181;Alfa Embalagens Ltda;EM-024;Fita gomada kraft reforcada (rl);240.00;18.90;0.18
+PC-2026-017;11222333000181;Alfa Embalagens Ltda;EM-010;Colmeia divisora papelao 24 copos;3200.00;2.40;0.12
+PC-2026-018;77888999000181;TermoRefratários SP Ltda;RF-009;Manta fibra ceramica 25mm (rl);16.00;420.00;0.18
+PC-2026-018;77888999000181;TermoRefratários SP Ltda;RF-001;Tijolo magnesiano forno tanque;80.00;148.00;0.18
+PC-2026-018;77888999000181;TermoRefratários SP Ltda;RF-005;Massa refrataria aluminosa (kg);500.00;12.80;0.18
+PC-2026-019;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;132.00;68.00;0.12
+PC-2026-019;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;99.00;54.00;0.12
+PC-2026-021;44555666000181;Vetor Transportes e Logística;EM-040;Papel kraft forro de pallet (kg);540.00;6.20;0.12
+PC-2026-021;44555666000181;Vetor Transportes e Logística;LG-004;Paletizacao e shrink mecanizado;108.00;18.50;0.12
+PC-2026-021;44555666000181;Vetor Transportes e Logística;LG-001;Frete dedicado carga fechada SP;5.00;1450.00;0.12
+PC-2026-022;33444555000181;Química Bandeirantes Ltda;MP-009;Sulfato de sodio anidro (kg);1440.00;4.85;0.12
+PC-2026-022;33444555000181;Química Bandeirantes Ltda;MP-014;Oxido de alumina tecnico (kg);540.00;11.40;0.18
+PC-2026-023;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;11.00;340.00;0.12
+PC-2026-023;19283746000188;AçoSul Componentes Industriais;MN-007;Correia sincronizadora industrial;16.00;142.00;0.12
+PC-2026-023;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;10.00;215.00;0.12
+PC-2026-024;55666777000181;Delta EPI e Segurança Ltda;EP-017;Botina seguranca bico composite;45.00;118.00;0.18
+PC-2026-024;55666777000181;Delta EPI e Segurança Ltda;EP-004;Oculos de protecao incolor CA 11268;150.00;14.50;0.18
+PC-2026-024;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;80.00;29.90;0.18
+PC-2026-024;55666777000181;Delta EPI e Segurança Ltda;EP-013;Protetor auricular silicone plug;400.00;3.20;0.18
+PC-2026-025;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;250.00;34.50;0.07
+PC-2026-025;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;23.00;178.00;0.12
+PC-2026-026;77888999000181;TermoRefratários SP Ltda;RF-005;Massa refrataria aluminosa (kg);450.00;12.80;0.18
+PC-2026-026;77888999000181;TermoRefratários SP Ltda;RF-009;Manta fibra ceramica 25mm (rl);14.00;420.00;0.18
+PC-2026-026;77888999000181;TermoRefratários SP Ltda;RF-001;Tijolo magnesiano forno tanque;72.00;148.00;0.18
+PC-2026-027;88999111000102;PackFlex Polímeros S.A.;EM-051;Saco termocontratil PEBD (kg);540.00;16.40;0.12
+PC-2026-027;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);38.00;185.00;0.12
+PC-2026-027;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);30.00;64.00;0.12
+PC-2026-028;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);26.00;185.00;0.12
+PC-2026-028;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);20.00;64.00;0.12
+PC-2026-029;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);80.00;185.00;0.12
+PC-2026-029;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);40.00;142.00;0.12
+PC-2026-029;22333444000181;Mineração Paulista S.A.;MP-008;Dolomita calcinada industrial (t);30.00;198.50;0.12
+PC-2026-031;44555666000181;Vetor Transportes e Logística;LG-004;Paletizacao e shrink mecanizado;150.00;18.50;0.12
+PC-2026-031;44555666000181;Vetor Transportes e Logística;LG-001;Frete dedicado carga fechada SP;8.00;1450.00;0.12
+PC-2026-032;11222333000181;Alfa Embalagens Ltda;EM-015;Caixa papelao ondulado 12 tacas;2250.00;3.85;0.18
+PC-2026-032;11222333000181;Alfa Embalagens Ltda;EM-018;Separador micro-ondulado 40x60;2880.00;1.65;0.12
+PC-2026-032;11222333000181;Alfa Embalagens Ltda;EM-024;Fita gomada kraft reforcada (rl);270.00;18.90;0.18
+PC-2026-033;19283746000188;AçoSul Componentes Industriais;MN-007;Correia sincronizadora industrial;24.00;142.00;0.12
+PC-2026-033;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;14.00;215.00;0.12
+PC-2026-033;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;17.00;340.00;0.12
+PC-2026-034;77888999000181;TermoRefratários SP Ltda;RF-001;Tijolo magnesiano forno tanque;64.00;148.00;0.18
+PC-2026-034;77888999000181;TermoRefratários SP Ltda;RF-005;Massa refrataria aluminosa (kg);400.00;12.80;0.18
+PC-2026-035;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;18.00;178.00;0.12
+PC-2026-035;27364519000105;Energia & Utilidades Sudeste;EP-025;Kit absorcao contencao quimica;12.00;265.00;0.12
+PC-2026-035;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;200.00;34.50;0.07
+PC-2026-036;44555666000181;Vetor Transportes e Logística;EM-040;Papel kraft forro de pallet (kg);660.00;6.20;0.12
+PC-2026-036;44555666000181;Vetor Transportes e Logística;LG-004;Paletizacao e shrink mecanizado;132.00;18.50;0.12
+PC-2026-036;44555666000181;Vetor Transportes e Logística;LG-001;Frete dedicado carga fechada SP;7.00;1450.00;0.12
+PC-2026-037;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;108.00;68.00;0.12
+PC-2026-037;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;81.00;54.00;0.12
+PC-2026-038;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;96.00;29.90;0.18
+PC-2026-038;55666777000181;Delta EPI e Segurança Ltda;EP-013;Protetor auricular silicone plug;480.00;3.20;0.18
+PC-2026-038;55666777000181;Delta EPI e Segurança Ltda;EP-017;Botina seguranca bico composite;54.00;118.00;0.18
+PC-2026-039;33444555000181;Química Bandeirantes Ltda;MP-014;Oxido de alumina tecnico (kg);360.00;11.40;0.18
+PC-2026-039;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);16.00;2150.00;0.12
+PC-2026-039;33444555000181;Química Bandeirantes Ltda;MP-005;Feldspato potassico (t);14.00;510.00;0.12
+PC-2026-039;33444555000181;Química Bandeirantes Ltda;MP-009;Sulfato de sodio anidro (kg);960.00;4.85;0.12
+PC-2026-040;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);20.00;2150.00;0.12
+PC-2026-040;33444555000181;Química Bandeirantes Ltda;MP-005;Feldspato potassico (t);18.00;510.00;0.12
+PC-2026-041;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);88.00;185.00;0.12
+PC-2026-041;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);44.00;142.00;0.12
+PC-2026-041;22333444000181;Mineração Paulista S.A.;MP-008;Dolomita calcinada industrial (t);33.00;198.50;0.12
+PC-2026-043;44555666000181;Vetor Transportes e Logística;LG-004;Paletizacao e shrink mecanizado;108.00;18.50;0.12
+PC-2026-043;44555666000181;Vetor Transportes e Logística;LG-001;Frete dedicado carga fechada SP;5.00;1450.00;0.12
+PC-2026-044;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;17.00;340.00;0.12
+PC-2026-044;19283746000188;AçoSul Componentes Industriais;MN-007;Correia sincronizadora industrial;24.00;142.00;0.12
+PC-2026-044;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;14.00;215.00;0.12
+PC-2026-045;88999111000102;PackFlex Polímeros S.A.;EM-051;Saco termocontratil PEBD (kg);360.00;16.40;0.12
+PC-2026-045;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);26.00;185.00;0.12
+PC-2026-045;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);20.00;64.00;0.12
+PC-2026-046;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;200.00;34.50;0.07
+PC-2026-046;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;18.00;178.00;0.12
+PC-2026-047;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;99.00;54.00;0.12
+PC-2026-047;66777888000181;Madeireira Alto Tietê Ltda;EM-033;Cantoneira papelao prensado 2m;660.00;6.40;0.12
+PC-2026-047;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;132.00;68.00;0.12
+PC-2026-048;19283746000188;AçoSul Componentes Industriais;MN-007;Correia sincronizadora industrial;25.00;142.00;0.12
+PC-2026-048;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;15.00;215.00;0.12
+PC-2026-048;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;18.00;340.00;0.12
+PC-2026-049;55666777000181;Delta EPI e Segurança Ltda;EP-004;Oculos de protecao incolor CA 11268;180.00;14.50;0.18
+PC-2026-049;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;96.00;29.90;0.18
+PC-2026-050;77888999000181;TermoRefratários SP Ltda;RF-005;Massa refrataria aluminosa (kg);400.00;12.80;0.18
+PC-2026-050;77888999000181;TermoRefratários SP Ltda;RF-009;Manta fibra ceramica 25mm (rl);13.00;420.00;0.18
+PC-2026-050;77888999000181;TermoRefratários SP Ltda;RF-001;Tijolo magnesiano forno tanque;64.00;148.00;0.18
+PC-2026-051;11222333000181;Alfa Embalagens Ltda;EM-010;Colmeia divisora papelao 24 copos;4000.00;2.40;0.12
+PC-2026-051;11222333000181;Alfa Embalagens Ltda;EM-015;Caixa papelao ondulado 12 tacas;2500.00;3.85;0.18
+PC-2026-051;11222333000181;Alfa Embalagens Ltda;EM-018;Separador micro-ondulado 40x60;3200.00;1.65;0.12
+PC-2026-051;11222333000181;Alfa Embalagens Ltda;EM-024;Fita gomada kraft reforcada (rl);300.00;18.90;0.18
+PC-2026-052;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);35.00;185.00;0.12
+PC-2026-052;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);28.00;64.00;0.12
+PC-2026-053;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);100.00;185.00;0.12
+PC-2026-053;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);50.00;142.00;0.12
+PC-2026-053;22333444000181;Mineração Paulista S.A.;MP-008;Dolomita calcinada industrial (t);38.00;198.50;0.12
+PC-2026-055;44555666000181;Vetor Transportes e Logística;LG-004;Paletizacao e shrink mecanizado;144.00;18.50;0.12
+PC-2026-055;44555666000181;Vetor Transportes e Logística;LG-001;Frete dedicado carga fechada SP;7.00;1450.00;0.12
+PC-2026-056;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;11.00;340.00;0.12
+PC-2026-056;19283746000188;AçoSul Componentes Industriais;MN-007;Correia sincronizadora industrial;16.00;142.00;0.12
+PC-2026-056;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;10.00;215.00;0.12
+PC-2026-057;77888999000181;TermoRefratários SP Ltda;RF-009;Manta fibra ceramica 25mm (rl);16.00;420.00;0.18
+PC-2026-057;77888999000181;TermoRefratários SP Ltda;RF-001;Tijolo magnesiano forno tanque;80.00;148.00;0.18
+PC-2026-057;77888999000181;TermoRefratários SP Ltda;RF-005;Massa refrataria aluminosa (kg);500.00;12.80;0.18
+PC-2026-058;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;220.00;34.50;0.07
+PC-2026-058;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;20.00;178.00;0.12
+PC-2026-059;33444555000181;Química Bandeirantes Ltda;MP-014;Oxido de alumina tecnico (kg);563.00;11.40;0.18
+PC-2026-059;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);25.00;2150.00;0.12
+PC-2026-059;33444555000181;Química Bandeirantes Ltda;MP-005;Feldspato potassico (t);23.00;510.00;0.12
+PC-2026-060;27364519000105;Energia & Utilidades Sudeste;EP-025;Kit absorcao contencao quimica;11.00;265.00;0.12
+PC-2026-060;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;180.00;34.50;0.07
+PC-2026-060;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;16.00;178.00;0.12
+PC-2026-061;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;96.00;68.00;0.12
+PC-2026-061;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;72.00;54.00;0.12
+PC-2026-062;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;80.00;29.90;0.18
+PC-2026-062;55666777000181;Delta EPI e Segurança Ltda;EP-013;Protetor auricular silicone plug;400.00;3.20;0.18
+PC-2026-062;55666777000181;Delta EPI e Segurança Ltda;EP-017;Botina seguranca bico composite;45.00;118.00;0.18
+PC-2026-063;22333444000181;Mineração Paulista S.A.;MP-008;Dolomita calcinada industrial (t);33.00;198.50;0.12
+PC-2026-063;22333444000181;Mineração Paulista S.A.;MP-012;Quartzo granulado malha 40 (t);24.00;275.00;0.12
+PC-2026-063;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);88.00;185.00;0.12
+PC-2026-063;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);44.00;142.00;0.12
+PC-2026-064;22333444000181;Mineração Paulista S.A.;MP-012;Quartzo granulado malha 40 (t);28.00;275.00;0.12
+PC-2026-064;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);100.00;185.00;0.12
+PC-2026-065;11222333000181;Alfa Embalagens Ltda;EM-018;Separador micro-ondulado 40x60;2880.00;1.65;0.12
+PC-2026-065;11222333000181;Alfa Embalagens Ltda;EM-024;Fita gomada kraft reforcada (rl);270.00;18.90;0.18
+PC-2026-065;11222333000181;Alfa Embalagens Ltda;EM-010;Colmeia divisora papelao 24 copos;3600.00;2.40;0.12
+PC-2026-067;19283746000188;AçoSul Componentes Industriais;MN-011;Valvula solenoide pneumatica 1/2;10.00;215.00;0.12
+PC-2026-067;19283746000188;AçoSul Componentes Industriais;MN-002;Rolamento autocompensador 22212;11.00;340.00;0.12
+PC-2026-068;27364519000105;Energia & Utilidades Sudeste;MN-024;Filtro coalescente linha ar comp.;18.00;178.00;0.12
+PC-2026-068;27364519000105;Energia & Utilidades Sudeste;EP-025;Kit absorcao contencao quimica;12.00;265.00;0.12
+PC-2026-068;27364519000105;Energia & Utilidades Sudeste;MN-020;Oleo lubrificante sintetico ISO 220;200.00;34.50;0.07
+PC-2026-069;88999111000102;PackFlex Polímeros S.A.;EM-051;Saco termocontratil PEBD (kg);495.00;16.40;0.12
+PC-2026-069;88999111000102;PackFlex Polímeros S.A.;EM-054;Cinta arqueacao PET 16mm (rl);35.00;185.00;0.12
+PC-2026-069;88999111000102;PackFlex Polímeros S.A.;EM-058;Selo metalico arqueacao 16mm (cx);28.00;64.00;0.12
+PC-2026-070;33444555000181;Química Bandeirantes Ltda;MP-009;Sulfato de sodio anidro (kg);1500.00;4.85;0.12
+PC-2026-070;33444555000181;Química Bandeirantes Ltda;MP-014;Oxido de alumina tecnico (kg);563.00;11.40;0.18
+PC-2026-072;55666777000181;Delta EPI e Segurança Ltda;EP-017;Botina seguranca bico composite;54.00;118.00;0.18
+PC-2026-072;55666777000181;Delta EPI e Segurança Ltda;EP-004;Oculos de protecao incolor CA 11268;180.00;14.50;0.18
+PC-2026-072;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;96.00;29.90;0.18
+PC-2026-072;55666777000181;Delta EPI e Segurança Ltda;EP-013;Protetor auricular silicone plug;480.00;3.20;0.18

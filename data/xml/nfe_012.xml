@@ -1,54 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261244555666000181550010000010121700010120" versao="4.00">
+    <infNFe Id="NFe35260766777888000184550010000010121700010120" versao="4.00">
       <ide>
         <cUF>35</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1012</nNF>
-        <dhEmi>2026-12-05T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-25T10:17:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>44555666000180</CNPJ>
-        <xNome>Vetor Transportes e Logística</xNome>
+        <CNPJ>66777888000184</CNPJ>
+        <xNome>Madeireira Alto Tietê Ltda</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>EM-040</cProd>
-          <xProd>Papel kraft forro de pallet (kg)</xProd>
-          <NCM>48043990</NCM>
-          <CFOP>1101</CFOP>
-          <qCom>600.00</qCom>
-          <vUnCom>6.20</vUnCom>
-          <vProd>3720.00</vProd>
+          <cProd>EM-033</cProd>
+          <xProd>Cantoneira papelao prensado 2m</xProd>
+          <NCM>48239099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>480.00</qCom>
+          <vUnCom>6.40</vUnCom>
+          <vProd>3072.00</vProd>
           <xPed>PC-2026-012</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>3720.00</vBC>
+              <vBC>3072.00</vBC>
               <pICMS>12.00</pICMS>
-              <vICMS>446.40</vICMS>
+              <vICMS>368.64</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>3072.00</vBC>
+              <pIPI>3.25</pIPI>
+              <vIPI>99.84</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-022</cProd>
+          <xProd>Pallet PBR madeira tratada</xProd>
+          <NCM>44152000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>96.00</qCom>
+          <vUnCom>68.00</vUnCom>
+          <vProd>6528.00</vProd>
+          <xPed>PC-2026-012</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>6528.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>783.36</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6528.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EM-031</cProd>
+          <xProd>Filme stretch 500mm 25 micras</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>72.00</qCom>
+          <vUnCom>54.00</vUnCom>
+          <vProd>3888.00</vProd>
+          <xPed>PC-2026-012</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>3888.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>466.56</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>3888.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>194.40</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>3720.00</vBC>
-          <vICMS>446.40</vICMS>
-          <vProd>3720.00</vProd>
-          <vFrete>95.00</vFrete>
+          <vBC>13488.00</vBC>
+          <vICMS>1618.56</vICMS>
+          <vProd>13488.00</vProd>
+          <vIPI>294.24</vIPI>
+          <vFrete>465.00</vFrete>
           <vDesc>0.00</vDesc>
-          <vNF>3815.00</vNF>
+          <vNF>14247.24</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261244555666000181550010000010121700010120</chNFe>
+      <chNFe>35260766777888000184550010000010121700010120</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

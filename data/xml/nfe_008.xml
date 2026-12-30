@@ -1,54 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261144555666000181550010000010081700010085" versao="4.00">
+    <infNFe Id="NFe35260755666777000181550010000010081700010084" versao="4.00">
       <ide>
         <cUF>35</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1008</nNF>
-        <dhEmi>2026-11-22T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-16T15:49:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>44555666000181</CNPJ>
-        <xNome>Vetor Transportes e Logística</xNome>
+        <CNPJ>55666777000181</CNPJ>
+        <xNome>Delta EPI e Segurança Ltda</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>FR-001</cProd>
-          <xProd>Servico de frete rodoviario insumos</xProd>
-          <NCM>00000000</NCM>
-          <CFOP>1353</CFOP>
-          <qCom>1.00</qCom>
-          <vUnCom>3850.00</vUnCom>
-          <vProd>3850.00</vProd>
-          
+          <cProd>EP-017</cProd>
+          <xProd>Botina seguranca bico composite</xProd>
+          <NCM>64034000</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>50.00</qCom>
+          <vUnCom>118.00</vUnCom>
+          <vProd>5900.00</vProd>
+          <xPed>PC-2026-907</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>3850.00</vBC>
-              <pICMS>12.00</pICMS>
-              <vICMS>462.00</vICMS>
+              <vBC>5900.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1062.00</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>5900.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EP-004</cProd>
+          <xProd>Oculos de protecao incolor CA 11268</xProd>
+          <NCM>90049020</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>165.00</qCom>
+          <vUnCom>14.50</vUnCom>
+          <vProd>2392.50</vProd>
+          <xPed>PC-2026-907</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2392.50</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>430.65</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>2392.50</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>119.63</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EP-009</cProd>
+          <xProd>Luva vaqueta operador empilhadeira</xProd>
+          <NCM>42032900</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>88.00</qCom>
+          <vUnCom>29.90</vUnCom>
+          <vProd>2631.20</vProd>
+          <xPed>PC-2026-907</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2631.20</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>473.62</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>2631.20</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>3850.00</vBC>
-          <vICMS>462.00</vICMS>
-          <vProd>3850.00</vProd>
-          <vFrete>0.00</vFrete>
+          <vBC>10923.70</vBC>
+          <vICMS>1966.27</vICMS>
+          <vProd>10923.70</vProd>
+          <vIPI>119.63</vIPI>
+          <vFrete>665.00</vFrete>
           <vDesc>0.00</vDesc>
-          <vNF>3850.00</vNF>
+          <vNF>11708.33</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261144555666000181550010000010081700010085</chNFe>
+      <chNFe>35260755666777000181550010000010081700010084</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

@@ -1,54 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261111222333000181550010000010031700010038" versao="4.00">
+    <infNFe Id="NFe31260788999111000102550010000010031700010030" versao="4.00">
       <ide>
-        <cUF>35</cUF>
+        <cUF>31</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1003</nNF>
-        <dhEmi>2026-11-08T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-06T10:14:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>11222333000181</CNPJ>
-        <xNome>Alfa Embalagens Ltda</xNome>
+        <CNPJ>88999111000102</CNPJ>
+        <xNome>PackFlex Polímeros S.A.</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>EM-010</cProd>
-          <xProd>Colmeia divisora papelao p/ 24 copos</xProd>
-          <NCM>48191000</NCM>
-          <CFOP>1101</CFOP>
-          <qCom>4000.00</qCom>
-          <vUnCom>2.68</vUnCom>
-          <vProd>10720.00</vProd>
+          <cProd>EM-051</cProd>
+          <xProd>Saco termocontratil PEBD (kg)</xProd>
+          <NCM>39232190</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>563.00</qCom>
+          <vUnCom>17.88</vUnCom>
+          <vProd>10066.44</vProd>
           <xPed>PC-2026-003</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>10720.00</vBC>
+              <vBC>10066.44</vBC>
               <pICMS>12.00</pICMS>
-              <vICMS>1286.40</vICMS>
+              <vICMS>1207.97</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>10066.44</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>503.32</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-054</cProd>
+          <xProd>Cinta arqueacao PET 16mm (rl)</xProd>
+          <NCM>39206299</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>40.00</qCom>
+          <vUnCom>185.00</vUnCom>
+          <vProd>7400.00</vProd>
+          <xPed>PC-2026-003</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7400.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>888.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7400.00</vBC>
+              <pIPI>6.50</pIPI>
+              <vIPI>481.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EM-058</cProd>
+          <xProd>Selo metalico arqueacao 16mm (cx)</xProd>
+          <NCM>83099000</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>31.00</qCom>
+          <vUnCom>64.00</vUnCom>
+          <vProd>1984.00</vProd>
+          <xPed>PC-2026-003</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>1984.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>238.08</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>1984.00</vBC>
+              <pIPI>9.75</pIPI>
+              <vIPI>193.44</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>10720.00</vBC>
-          <vICMS>1286.40</vICMS>
-          <vProd>10720.00</vProd>
-          <vFrete>180.00</vFrete>
+          <vBC>19450.44</vBC>
+          <vICMS>2334.05</vICMS>
+          <vProd>19450.44</vProd>
+          <vIPI>1177.76</vIPI>
+          <vFrete>390.00</vFrete>
           <vDesc>0.00</vDesc>
-          <vNF>10900.00</vNF>
+          <vNF>21018.20</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261111222333000181550010000010031700010038</chNFe>
+      <chNFe>31260788999111000102550010000010031700010030</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261033444555000181550010000010391700010398" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1039</nNF>
+        <dhEmi>2026-10-06T10:26:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>33444555000181</CNPJ>
+        <xNome>Química Bandeirantes Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-014</cProd>
+          <xProd>Oxido de alumina tecnico (kg)</xProd>
+          <NCM>28182090</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>360.00</qCom>
+          <vUnCom>12.43</vUnCom>
+          <vProd>4474.80</vProd>
+          <xPed>PC-2026-039</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4474.80</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>805.46</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4474.80</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>223.74</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>MP-002</cProd>
+          <xProd>Barrilha densa soda calcinada (t)</xProd>
+          <NCM>28362010</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>16.00</qCom>
+          <vUnCom>2150.00</vUnCom>
+          <vProd>34400.00</vProd>
+          <xPed>PC-2026-039</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>34400.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>4128.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>34400.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>1720.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>MP-005</cProd>
+          <xProd>Feldspato potassico (t)</xProd>
+          <NCM>25291000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>14.00</qCom>
+          <vUnCom>510.00</vUnCom>
+          <vProd>7140.00</vProd>
+          <xPed>PC-2026-039</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7140.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>856.80</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7140.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>MP-009</cProd>
+          <xProd>Sulfato de sodio anidro (kg)</xProd>
+          <NCM>28331110</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>960.00</qCom>
+          <vUnCom>4.85</vUnCom>
+          <vProd>4656.00</vProd>
+          <xPed>PC-2026-039</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4656.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>558.72</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4656.00</vBC>
+              <pIPI>3.25</pIPI>
+              <vIPI>151.32</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>50670.80</vBC>
+          <vICMS>6348.98</vICMS>
+          <vProd>50670.80</vProd>
+          <vIPI>2095.06</vIPI>
+          <vFrete>690.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>53455.86</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261033444555000181550010000010391700010398</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

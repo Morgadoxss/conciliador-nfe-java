@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe31260888999111000102550010000010151700010159" versao="4.00">
+      <ide>
+        <cUF>31</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1015</nNF>
+        <dhEmi>2026-08-06T13:38:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>88999111000102</CNPJ>
+        <xNome>PackFlex Polímeros S.A.</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-051</cProd>
+          <xProd>Saco termocontratil PEBD (kg)</xProd>
+          <NCM>39232190</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>405.00</qCom>
+          <vUnCom>17.88</vUnCom>
+          <vProd>7241.40</vProd>
+          <xPed>PC-2026-015</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7241.40</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>868.97</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7241.40</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>362.07</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-054</cProd>
+          <xProd>Cinta arqueacao PET 16mm (rl)</xProd>
+          <NCM>39206299</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>29.00</qCom>
+          <vUnCom>185.00</vUnCom>
+          <vProd>5365.00</vProd>
+          <xPed>PC-2026-015</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>5365.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>643.80</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>5365.00</vBC>
+              <pIPI>6.50</pIPI>
+              <vIPI>348.73</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EM-058</cProd>
+          <xProd>Selo metalico arqueacao 16mm (cx)</xProd>
+          <NCM>83099000</NCM>
+          <CFOP>2101</CFOP>
+          <qCom>23.00</qCom>
+          <vUnCom>64.00</vUnCom>
+          <vProd>1472.00</vProd>
+          <xPed>PC-2026-015</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>1472.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>176.64</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>1472.00</vBC>
+              <pIPI>9.75</pIPI>
+              <vIPI>143.52</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>14078.40</vBC>
+          <vICMS>1689.41</vICMS>
+          <vProd>14078.40</vProd>
+          <vIPI>854.32</vIPI>
+          <vFrete>630.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>15562.72</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>31260888999111000102550010000010151700010159</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261222333444000181550010000010641700010649" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1064</nNF>
+        <dhEmi>2026-12-08T08:21:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>22333444000181</CNPJ>
+        <xNome>Mineração Paulista S.A.</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-012</cProd>
+          <xProd>Quartzo granulado malha 40 (t)</xProd>
+          <NCM>25061000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>28.00</qCom>
+          <vUnCom>275.00</vUnCom>
+          <vProd>7700.00</vProd>
+          <xPed>PC-2026-064</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7700.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>924.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7700.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>MP-001</cProd>
+          <xProd>Areia silica lavada (t)</xProd>
+          <NCM>25051000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>100.00</qCom>
+          <vUnCom>185.00</vUnCom>
+          <vProd>18500.00</vProd>
+          <xPed>PC-2026-064</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>18500.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>2220.00</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>18500.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>26200.00</vBC>
+          <vICMS>3144.00</vICMS>
+          <vProd>26200.00</vProd>
+          <vIPI>0.00</vIPI>
+          <vFrete>385.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>26585.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261222333444000181550010000010641700010649</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

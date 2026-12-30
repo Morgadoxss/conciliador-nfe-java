@@ -1,54 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
   <NFe>
-    <infNFe Id="NFe35261155666777000181550010000010061700010064" versao="4.00">
+    <infNFe Id="NFe35260766777888000181550010000010061700010063" versao="4.00">
       <ide>
         <cUF>35</cUF>
         <mod>55</mod>
         <serie>1</serie>
         <nNF>1006</nNF>
-        <dhEmi>2026-11-17T09:15:00-03:00</dhEmi>
+        <dhEmi>2026-07-12T13:35:00-03:00</dhEmi>
       </ide>
       <emit>
-        <CNPJ>55666777000181</CNPJ>
-        <xNome>Delta EPI e Segurança Ltda</xNome>
+        <CNPJ>66777888000181</CNPJ>
+        <xNome>Madeireira Alto Tietê Ltda</xNome>
       </emit>
       <det nItem="1">
         <prod>
-          <cProd>EP-004</cProd>
-          <xProd>Oculos de protecao incolor CA 11268</xProd>
-          <NCM>90049020</NCM>
-          <CFOP>1556</CFOP>
-          <qCom>150.00</qCom>
-          <vUnCom>14.50</vUnCom>
-          <vProd>2175.00</vProd>
+          <cProd>EM-033</cProd>
+          <xProd>Cantoneira papelao prensado 2m</xProd>
+          <NCM>48239099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>480.00</qCom>
+          <vUnCom>6.40</vUnCom>
+          <vProd>3072.00</vProd>
           <xPed>PC-2026-006</xPed>
         </prod>
         <imposto>
           <ICMS>
             <ICMS00>
-              <vBC>2175.00</vBC>
-              <pICMS>18.00</pICMS>
-              <vICMS>391.50</vICMS>
+              <vBC>3072.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>368.64</vICMS>
             </ICMS00>
           </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>3072.00</vBC>
+              <pIPI>3.25</pIPI>
+              <vIPI>99.84</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-022</cProd>
+          <xProd>Pallet PBR madeira tratada</xProd>
+          <NCM>44152000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>96.00</qCom>
+          <vUnCom>68.00</vUnCom>
+          <vProd>6528.00</vProd>
+          <xPed>PC-2026-006</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>6528.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>783.36</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>6528.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EM-031</cProd>
+          <xProd>Filme stretch 500mm 25 micras</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>72.00</qCom>
+          <vUnCom>54.00</vUnCom>
+          <vProd>3888.00</vProd>
+          <xPed>PC-2026-006</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>3888.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>466.56</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>3888.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>194.40</vIPI>
+            </IPITrib>
+          </IPI>
         </imposto>
       </det>
       <total>
         <ICMSTot>
-          <vBC>2175.00</vBC>
-          <vICMS>391.50</vICMS>
-          <vProd>2175.00</vProd>
-          <vFrete>0.00</vFrete>
-          <vDesc>50.00</vDesc>
-          <vNF>2125.00</vNF>
+          <vBC>13488.00</vBC>
+          <vICMS>1618.56</vICMS>
+          <vProd>13488.00</vProd>
+          <vIPI>294.24</vIPI>
+          <vFrete>555.00</vFrete>
+          <vDesc>245.00</vDesc>
+          <vNF>14092.24</vNF>
         </ICMSTot>
       </total>
     </infNFe>
   </NFe>
   <protNFe versao="4.00">
     <infProt>
-      <chNFe>35261155666777000181550010000010061700010064</chNFe>
+      <chNFe>35260766777888000181550010000010061700010063</chNFe>
     </infProt>
   </protNFe>
 </nfeProc>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261066777888000181550010000010371700010377" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1037</nNF>
+        <dhEmi>2026-10-02T08:12:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>66777888000181</CNPJ>
+        <xNome>Madeireira Alto Tietê Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-022</cProd>
+          <xProd>Pallet PBR madeira tratada</xProd>
+          <NCM>44152000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>108.00</qCom>
+          <vUnCom>68.00</vUnCom>
+          <vProd>7344.00</vProd>
+          <xPed>PC-2026-037</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7344.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>881.28</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>7344.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-031</cProd>
+          <xProd>Filme stretch 500mm 25 micras</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>81.00</qCom>
+          <vUnCom>54.00</vUnCom>
+          <vProd>4374.00</vProd>
+          <xPed>PC-2026-037</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4374.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>524.88</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4374.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>218.70</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>11718.00</vBC>
+          <vICMS>1406.16</vICMS>
+          <vProd>11718.00</vProd>
+          <vIPI>218.70</vIPI>
+          <vFrete>580.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>12516.70</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261066777888000181550010000010371700010377</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

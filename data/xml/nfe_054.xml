@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261111222333000181550010000010541700010541" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1054</nNF>
+        <dhEmi>2026-11-12T16:11:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>11222333000181</CNPJ>
+        <xNome>Alfa Embalagens Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-024</cProd>
+          <xProd>Fita gomada kraft reforcada (rl)</xProd>
+          <NCM>48114110</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>270.00</qCom>
+          <vUnCom>18.90</vUnCom>
+          <vProd>5103.00</vProd>
+          <xPed>PC-2026-953</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>5103.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>918.54</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>5103.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>255.15</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EM-010</cProd>
+          <xProd>Colmeia divisora papelao 24 copos</xProd>
+          <NCM>48192000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>3600.00</qCom>
+          <vUnCom>2.40</vUnCom>
+          <vProd>8640.00</vProd>
+          <xPed>PC-2026-953</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>8640.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>1036.80</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>8640.00</vBC>
+              <pIPI>3.25</pIPI>
+              <vIPI>280.80</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EM-015</cProd>
+          <xProd>Caixa papelao ondulado 12 tacas</xProd>
+          <NCM>48191000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>2250.00</qCom>
+          <vUnCom>3.85</vUnCom>
+          <vProd>8662.50</vProd>
+          <xPed>PC-2026-953</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>8662.50</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>1559.25</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>8662.50</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>433.13</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>EM-018</cProd>
+          <xProd>Separador micro-ondulado 40x60</xProd>
+          <NCM>48081000</NCM>
+          <CFOP>1102</CFOP>
+          <qCom>2880.00</qCom>
+          <vUnCom>1.65</vUnCom>
+          <vProd>4752.00</vProd>
+          <xPed>PC-2026-953</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4752.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>570.24</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>4752.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>27157.50</vBC>
+          <vICMS>4084.83</vICMS>
+          <vProd>27157.50</vProd>
+          <vIPI>969.08</vIPI>
+          <vFrete>675.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>28801.58</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261111222333000181550010000010541700010541</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35260855666777000181550010000010241700010247" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1024</nNF>
+        <dhEmi>2026-08-25T13:41:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>55666777000181</CNPJ>
+        <xNome>Delta EPI e Segurança Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EP-017</cProd>
+          <xProd>Botina seguranca bico composite</xProd>
+          <NCM>64034000</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>45.00</qCom>
+          <vUnCom>118.00</vUnCom>
+          <vProd>5310.00</vProd>
+          <xPed>PC-2026-024</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>5310.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>955.80</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>5310.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EP-004</cProd>
+          <xProd>Oculos de protecao incolor CA 11268</xProd>
+          <NCM>90049020</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>150.00</qCom>
+          <vUnCom>14.50</vUnCom>
+          <vProd>2175.00</vProd>
+          <xPed>PC-2026-024</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2175.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>391.50</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>2175.00</vBC>
+              <pIPI>5.00</pIPI>
+              <vIPI>108.75</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>EP-009</cProd>
+          <xProd>Luva vaqueta operador empilhadeira</xProd>
+          <NCM>42032900</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>80.00</qCom>
+          <vUnCom>29.90</vUnCom>
+          <vProd>2392.00</vProd>
+          <xPed>PC-2026-024</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2392.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>430.56</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>2392.00</vBC>
+              <pIPI>0.00</pIPI>
+              <vIPI>0.00</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>EP-013</cProd>
+          <xProd>Protetor auricular silicone plug</xProd>
+          <NCM>39269090</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>400.00</qCom>
+          <vUnCom>3.20</vUnCom>
+          <vProd>1280.00</vProd>
+          <xPed>PC-2026-024</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>1280.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>230.40</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IPI>
+            <IPITrib>
+              <vBC>1280.00</vBC>
+              <pIPI>6.50</pIPI>
+              <vIPI>83.20</vIPI>
+            </IPITrib>
+          </IPI>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>11157.00</vBC>
+          <vICMS>2008.26</vICMS>
+          <vProd>11157.00</vProd>
+          <vIPI>191.95</vIPI>
+          <vFrete>285.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>11633.95</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35260855666777000181550010000010241700010247</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

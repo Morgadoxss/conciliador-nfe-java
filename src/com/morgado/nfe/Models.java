@@ -16,6 +16,8 @@ public final class Models {
             BigDecimal valorTotal,
             BigDecimal aliquotaIcms,
             BigDecimal valorIcms,
+            BigDecimal aliquotaIpi,
+            BigDecimal valorIpi,
             String numeroPedido
     ) {}
 
@@ -28,6 +30,7 @@ public final class Models {
             String cnpjEmitente,
             String fornecedor,
             BigDecimal vProd,
+            BigDecimal vIpi,
             BigDecimal vFrete,
             BigDecimal vDesc,
             BigDecimal vIcms,
@@ -46,9 +49,20 @@ public final class Models {
             BigDecimal aliquotaIcms
     ) {}
 
+    public record ItemConciliacao(
+            ItemNfe item,
+            PedidoCompra pedidoItem,
+            boolean qtdDivergente,
+            boolean precoDivergente,
+            boolean icmsDivergente,
+            boolean itemNaoEncontrado
+    ) {}
+
     public record ResultadoConciliacao(
             NotaFiscal nota,
-            PedidoCompra pedido,
+            String numeroPedido,
+            List<PedidoCompra> pedidoItens,
+            List<ItemConciliacao> itensConciliados,
             String status,
             List<String> divergencias,
             BigDecimal diferencaValor,
