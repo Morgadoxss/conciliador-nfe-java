@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261266777888000181550010000010111700010114" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1011</nNF>
+        <dhEmi>2026-12-02T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>66777888000181</CNPJ>
+        <xNome>Madeireira Alto Tietê Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-031</cProd>
+          <xProd>Filme stretch 500mm 25 micras</xProd>
+          <NCM>39201099</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>90.00</qCom>
+          <vUnCom>54.00</vUnCom>
+          <vProd>4860.00</vProd>
+          <xPed>PC-2026-011</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>4860.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>583.20</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>4860.00</vBC>
+          <vICMS>583.20</vICMS>
+          <vProd>4860.00</vProd>
+          <vFrete>120.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>5130.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261266777888000181550010000010111700010114</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

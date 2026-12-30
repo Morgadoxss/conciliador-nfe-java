@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261166777888000181550010000010051700010059" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1005</nNF>
+        <dhEmi>2026-11-14T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>66777888000181</CNPJ>
+        <xNome>Madeireira Alto Tietê Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EM-022</cProd>
+          <xProd>Pallet PBR madeira tratada</xProd>
+          <NCM>44152000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>108.00</qCom>
+          <vUnCom>68.00</vUnCom>
+          <vProd>7344.00</vProd>
+          <xPed>PC-2026-005</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>7344.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>881.28</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>7344.00</vBC>
+          <vICMS>881.28</vICMS>
+          <vProd>7344.00</vProd>
+          <vFrete>240.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>7584.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261166777888000181550010000010051700010059</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261122333444000181550010000010011700010017" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1001</nNF>
+        <dhEmi>2026-11-03T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>22333444000181</CNPJ>
+        <xNome>Mineração Paulista S.A.</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-001</cProd>
+          <xProd>Areia silica lavada (t)</xProd>
+          <NCM>25051000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>80.00</qCom>
+          <vUnCom>185.00</vUnCom>
+          <vProd>14800.00</vProd>
+          <xPed>PC-2026-001</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>14800.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>1776.00</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>14800.00</vBC>
+          <vICMS>1776.00</vICMS>
+          <vProd>14800.00</vProd>
+          <vFrete>450.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>15250.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261122333444000181550010000010011700010017</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

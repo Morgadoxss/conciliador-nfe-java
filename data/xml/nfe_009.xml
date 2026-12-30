@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261133444555000181550010000010091700010090" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1009</nNF>
+        <dhEmi>2026-11-25T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>33444555000181</CNPJ>
+        <xNome>Química Bandeirantes Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-005</cProd>
+          <xProd>Feldspato potassico (t)</xProd>
+          <NCM>25291000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>18.00</qCom>
+          <vUnCom>542.00</vUnCom>
+          <vProd>9756.00</vProd>
+          <xPed>PC-2026-009</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>9756.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>1170.72</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>9756.00</vBC>
+          <vICMS>1170.72</vICMS>
+          <vProd>9756.00</vProd>
+          <vFrete>280.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>10036.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261133444555000181550010000010091700010090</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

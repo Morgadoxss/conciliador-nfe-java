@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261155666777000181550010000010061700010064" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1006</nNF>
+        <dhEmi>2026-11-17T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>55666777000181</CNPJ>
+        <xNome>Delta EPI e Segurança Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>EP-004</cProd>
+          <xProd>Oculos de protecao incolor CA 11268</xProd>
+          <NCM>90049020</NCM>
+          <CFOP>1556</CFOP>
+          <qCom>150.00</qCom>
+          <vUnCom>14.50</vUnCom>
+          <vProd>2175.00</vProd>
+          <xPed>PC-2026-006</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>2175.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>391.50</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>2175.00</vBC>
+          <vICMS>391.50</vICMS>
+          <vProd>2175.00</vProd>
+          <vFrete>0.00</vFrete>
+          <vDesc>50.00</vDesc>
+          <vNF>2125.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261155666777000181550010000010061700010064</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

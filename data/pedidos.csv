@@ -1,0 +1,12 @@
+pedido;cnpj_fornecedor;fornecedor;codigo_item;descricao;quantidade;valor_unitario;aliquota_icms
+PC-2026-001;22333444000181;Mineração Paulista S.A.;MP-001;Areia silica lavada (t);80.00;185.00;0.12
+PC-2026-002;33444555000181;Química Bandeirantes Ltda;MP-002;Barrilha densa soda calcinada (t);25.00;2150.00;0.12
+PC-2026-003;11222333000181;Alfa Embalagens Ltda;EM-010;Colmeia divisora papelao p/ 24 copos;4000.00;2.40;0.12
+PC-2026-004;22333444000181;Mineração Paulista S.A.;MP-003;Calcario calcitico moido (t);40.00;142.00;0.12
+PC-2026-005;66777888000181;Madeireira Alto Tietê Ltda;EM-022;Pallet PBR madeira tratada;120.00;68.00;0.12
+PC-2026-006;55666777000181;Delta EPI e Segurança Ltda;EP-004;Oculos de protecao incolor CA 11268;150.00;14.50;0.18
+PC-2026-007;11222333000181;Alfa Embalagens Ltda;EM-015;Caixa papelao ondulado 12 tacas;2500.00;3.85;0.18
+PC-2026-009;33444555000181;Química Bandeirantes Ltda;MP-005;Feldspato potassico (t);18.00;510.00;0.12
+PC-2026-010;55666777000181;Delta EPI e Segurança Ltda;EP-009;Luva vaqueta operador empilhadeira;80.00;29.90;0.18
+PC-2026-011;66777888000181;Madeireira Alto Tietê Ltda;EM-031;Filme stretch 500mm 25 micras;90.00;54.00;0.12
+PC-2026-012;44555666000181;Vetor Transportes e Logística;EM-040;Papel kraft forro de pallet (kg);600.00;6.20;0.12

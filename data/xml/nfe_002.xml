@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261133444555000181550010000010021700010022" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1002</nNF>
+        <dhEmi>2026-11-05T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>33444555000181</CNPJ>
+        <xNome>Química Bandeirantes Ltda</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-002</cProd>
+          <xProd>Barrilha densa soda calcinada (t)</xProd>
+          <NCM>28362010</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>25.00</qCom>
+          <vUnCom>2150.00</vUnCom>
+          <vProd>53750.00</vProd>
+          <xPed>PC-2026-002</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>53750.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>6450.00</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>53750.00</vBC>
+          <vICMS>6450.00</vICMS>
+          <vProd>53750.00</vProd>
+          <vFrete>620.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>54370.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261133444555000181550010000010021700010022</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>

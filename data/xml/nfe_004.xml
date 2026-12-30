@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261122333444000181550010000010041700010043" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1004</nNF>
+        <dhEmi>2026-11-10T09:15:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>22333444000181</CNPJ>
+        <xNome>Mineração Paulista S.A.</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>MP-003</cProd>
+          <xProd>Calcario calcitico moido (t)</xProd>
+          <NCM>25210000</NCM>
+          <CFOP>1101</CFOP>
+          <qCom>40.00</qCom>
+          <vUnCom>142.00</vUnCom>
+          <vProd>5680.00</vProd>
+          <xPed>PC-2026-004</xPed>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <vBC>5680.00</vBC>
+              <pICMS>12.00</pICMS>
+              <vICMS>681.60</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>5680.00</vBC>
+          <vICMS>681.60</vICMS>
+          <vProd>5680.00</vProd>
+          <vFrete>310.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>5990.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>35261122333444000181550010000010041700010043</chNFe>
+    </infProt>
+  </protNFe>
+</nfeProc>
